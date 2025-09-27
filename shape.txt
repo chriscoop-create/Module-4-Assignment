@@ -1,0 +1,27 @@
+class Shape {
+    private int numberOfSides;
+
+    public Shape(int numberOfSides){
+        this.numberOfSides=numberOfSides;
+    }
+
+    public int getNumberOfSides(){
+        return numberOfSides;
+    }
+
+    public void setNumberOfSides(int numberOfSides){
+        this.numberOfSides=numberOfSides;
+    }
+}
+
+class Circle extends Shape{
+    public Circle(int numberOfSides){
+        super(numberOfSides);
+    }
+}
+
+class Rectangle extends Shape{
+    public Rectangle(int numberOfSides){
+        super(numberOfSides);
+    }
+}
